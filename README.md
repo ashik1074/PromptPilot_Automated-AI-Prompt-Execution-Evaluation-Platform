@@ -1,4 +1,4 @@
-# KONA AI Assistant Prompt Runner
+# PromptPilot - Automated AI Prompt Execution & Evaluation Platform
 
 Automated test runs for the **KONA CMS AI Assistant**. Write your test prompts once in Excel, run one command, and get every reply saved next to its prompt in a new, dated sheet, ready for review.
 
@@ -36,7 +36,8 @@ This tool does the sending and recording for you. People only do the part that n
  Responses.xlsx                    KONA portal (browser)
  ┌──────────────────┐   prompts   ┌────────────────────────────┐
  │ Prompt Library   │ ──────────▶ │ Login → KONA CMS →         │
- │ (never changed)  │             │ AI Assistant → send prompt │
+ │ (keeps updating  │             │ AI Assistant → send prompt │
+ │ with new prompts)│             │                            │
  └────────┬─────────┘             └─────────────┬──────────────┘
           │ copied each run                     │ reply
           ▼                                     ▼
@@ -46,11 +47,15 @@ This tool does the sending and recording for you. People only do the part that n
  └──────────────────────────────────────────────────────────────┘
           │
           ▼
-   Reviewers compare Generated Response with Expected Output
-   and set Status (Pass / Fail / Partially Correct / Need Review / Paused)
+ ┌──────────────────────────────────────────────────────────────┐
+ │ AI evaluation (planned): a locally installed, advanced       │
+ │ intelligent model compares Generated Response with Expected  │
+ │ Output and sets Status (Pass / Fail / Partially Correct /    │
+ │ Need Review / Paused)                                        │
+ └──────────────────────────────────────────────────────────────┘
 ```
 
-The tool **collects** replies. It does not mark them pass or fail: reviewers do that with the Status column.
+PromptPilot **collects** the assistant's replies. The next stage is AI evaluation, which is **planned and not built yet**: each reply goes to a locally installed, advanced intelligent model, which compares it with the Expected Output and marks it pass or fail in the Status column. Until that stage ships, reviewers set Status by hand.
 
 ---
 
@@ -121,8 +126,8 @@ Done: 6 saved, 0 failed.
 ```
 Don't click inside the browser window while the run is going. Each prompt usually takes about 10 seconds.
 
-### 5. Review the results
-Open `Responses.xlsx` and go to the new **Run-dd-mm-yy** sheet, placed right after Prompt Library. For each row:
+### 5. Evaluate the results
+In the planned AI evaluation stage, a locally installed, advanced intelligent model will do this step: it compares each reply with its Expected Output and sets Status. Until then, do it by hand. Open `Responses.xlsx` and go to the new **Run-dd-mm-yy** sheet, placed right after Prompt Library. For each row:
 1. Compare **Generated Response** with **Expected Output**.
 2. Choose a **Status** from the dropdown: *Pass*, *Fail*, *Partially Correct*, *Need Review* or *Paused*.
 3. Add **Notes** where a reply needs explaining, e.g. what was wrong.
