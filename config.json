@@ -1,0 +1,36 @@
+{
+  "excel_path": "Responses.xlsx",
+  "source_sheet": "Prompt Library",
+  "run_sheet_prefix": "Run-",
+  "run_sheet_date_format": "%d-%m-%y",
+  "prompt_header": "Prompt Text",
+  "response_header": "Generated Response",
+
+  "headless": false,
+  "fullscreen": true,
+  "window_width": 1920,
+  "window_height": 1080,
+  "slow_mo_ms": 0,
+  "navigation_timeout_ms": 60000,
+  "response_start_timeout_s": 60,
+  "response_max_wait_s": 300,
+  "response_stable_s": 4,
+  "pause_between_prompts_s": 2,
+  "new_chat_per_prompt": false,
+  "placeholder_texts": ["Thinking", "Typing", "Generating", "Loading", "Searching", "Analyzing"],
+
+  "portal_text": "Card Management System",
+  "sidebar_ai_assistant_text": "AI Assistant",
+  "new_chat_text": "New Chat",
+
+  "selectors": {
+    "email_input": "input[type='email'], input[name*='email' i], input[name*='user' i], input[id*='email' i], input[placeholder*='mail' i]",
+    "password_input": "input[type='password']",
+    "login_button": "button[type='submit'], button:has-text('Login'), button:has-text('Log in'), button:has-text('Sign in')",
+    "portal_card": "button[aria-label='Card Management'] .portal-select__mark, button.portal-select__item:has-text('Card Management System')",
+    "chat_input": "textarea, [contenteditable='true'], input[placeholder*='ask' i], input[placeholder*='message' i], input[placeholder*='type' i]",
+    "send_button": "",
+    "assistant_message": "",
+    "busy_indicator": "[class*='typing' i], [class*='loading' i], [class*='spinner' i], [aria-busy='true'], button:has-text('Stop')"
+  }
+}
